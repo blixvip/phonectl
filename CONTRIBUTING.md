@@ -1,6 +1,8 @@
 # Contributing to phonectl
 
-Thanks for helping! Questions and ideas are welcome in the **[Discord](https://discord.gg/zEB4VjmfSb)**, and bugs go in [GitHub issues](https://github.com/blixvip/phonectl/issues/new/choose).
+> 💬 **Before you open a PR, join the [blix open source Discord](https://discord.gg/wJfHQXfEMM).** It's the home for contributors across every blixvip repo: ask questions, run ideas by us, and talk through your PR.
+
+Thanks for helping! Questions and ideas are welcome in the **[Discord](https://discord.gg/wJfHQXfEMM)**, and bugs go in [GitHub issues](https://github.com/blixvip/phonectl/issues/new/choose).
 
 ## Finding something to work on
 
@@ -64,4 +66,4 @@ npm test
 - `src/find.mjs`, `src/scan.mjs`: port scan fallback for when mDNS discovery fails
 - `test/`: offline tests. `AGENTS.md`: the guide AI agents read; keep it in sync with CLI changes
 
-Built something with it? Show it off in the [Discord](https://discord.gg/zEB4VjmfSb).
+Built something with it? Show it off in the [Discord](https://discord.gg/wJfHQXfEMM).
